@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Malhaar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32f2d4d8784a4d68===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#09386C',
+        'on-primary-navy': '#FFFFFF',
+        'dark-background': '#061629',
+        'on-dark-background': '#FFFFFF',
+        'secondary-navy': '#102B49',
+        'on-secondary-navy': '#FFFFFF',
+        'accent-red': '#CB2124',
+        'on-accent-red': '#FFFFFF',
+        'light-background': '#F5F6F8',
+        'on-light-background': '#061629',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#061629',
+        'secondary-text': '#AAB5C4',
+        'muted-text-light': '#515F75',
+        'border-navy': '#223145',
+        'border-light': '#DFE2ED',
+        'success': '#1B8A5A',
+        'on-success': '#0B0B0B',
+        'success-tint': '#DCFCE7',
+        'on-success-tint': '#14532D',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-background text-on-dark-background font-body">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-dark-background flex flex-col pb-20 relative overflow-x-hidden">
+    <!-- Hero Stage Section -->
+    <header class="relative w-full overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCsVEqMIScGtAff9D32HeD578Og372-YYyIM96Dkle5ewj7Vji5z8fpuISGh1DISLQxYVCIkNKsU5wqgdY6BmzO9BZ-DvfyW7IWUoP7vOtGWhEknclfghNAyYkkAvfBGatbhww7fMuAp2TOHZhYVC6khxLur7pAvKlOFvgd9xr_HufjFiUmPC5IVE2GoCWlmAShdCqW5jYYzSC1wV8vu4EzvRR38-gSQ3qdYgqIHQYK-UVoDmM" alt="Indian classical and contemporary dancer in flowing crimson attire on stage" class="w-full h-64 object-cover object-top" data-stitch-original-src="2d2a33ff482c9bd8===../../images/hero_dancer.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-dark-background/70 via-dark-background/20 to-dark-background"></div>
+
+      <!-- Top App Bar -->
+      <div class="absolute top-0 inset-x-0 px-page-margin pt-4 pb-2 flex items-center justify-between">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-secondary-navy text-on-secondary-navy transition-colors duration-state-change ease-state-change hover:bg-primary-navy">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+
+        <span class="font-headline text-headline-md text-on-dark-background tracking-wide" data-design-text-token="headline-md">MALHAAR</span>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-secondary-navy text-on-secondary-navy transition-colors duration-state-change ease-state-change hover:bg-primary-navy">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="New announcements" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-accent-red"></span>
+        </button>
+      </div>
+
+      <!-- Festival Countdown -->
+      <div class="relative px-page-margin pb-6 -mt-8 flex flex-col gap-3">
+        <p class="font-headline text-headline-sm text-on-dark-background text-center" data-design-text-token="headline-sm">Festival Countdown</p>
+        <div class="grid grid-cols-4 gap-2 py-3 px-4 rounded-lg bg-secondary-navy/90 border border-border-navy text-center tabular-nums">
+          <div class="flex flex-col items-center gap-0.5 border-r border-border-navy">
+            <span class="font-title text-headline-md text-on-dark-background" data-design-text-token="headline-md">12</span>
+            <span class="text-label-sm text-secondary-text" data-design-text-token="label-sm">Days</span>
+          </div>
+          <div class="flex flex-col items-center gap-0.5 border-r border-border-navy">
+            <span class="font-title text-headline-md text-on-dark-background" data-design-text-token="headline-md">14</span>
+            <span class="text-label-sm text-secondary-text" data-design-text-token="label-sm">Hrs</span>
+          </div>
+          <div class="flex flex-col items-center gap-0.5 border-r border-border-navy">
+            <span class="font-title text-headline-md text-on-dark-background" data-design-text-token="headline-md">25</span>
+            <span class="text-label-sm text-secondary-text" data-design-text-token="label-sm">Mins</span>
+          </div>
+          <div class="flex flex-col items-center gap-0.5">
+            <span class="font-title text-headline-md text-on-dark-background" data-design-text-token="headline-md">08</span>
+            <span class="text-label-sm text-secondary-text" data-design-text-token="label-sm">Secs</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- White Content Sheet -->
+    <main class="flex-1 bg-surface-white text-on-surface-white rounded-t-xl px-page-margin pt-6 pb-10 flex flex-col gap-5">
+      <div class="flex items-center justify-between">
+        <h1 class="font-title text-headline-sm text-on-surface-white" data-design-text-token="headline-sm">Featured Competitions</h1>
+        <a href="../explore/Explore.html" class="inline-flex items-center gap-1 text-label-md text-primary-navy hover:text-accent-red transition-colors duration-state-change">
+          <span data-design-text-token="label-md">See all</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="flex flex-col gap-3">
+        <!-- COMPONENT: card-interactive -->
+        <a href="../event-detail/EventDetail.html?event=singing" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-lg bg-dark-background text-on-dark-background p-3 border border-border-navy flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:bg-secondary-navy">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCabXcHQFgZDOJ476Inml4hFAxMOH6qlXHfiMAMq3mePTWYuyF7FltHtbtvvDkg_ewRMcJJ0mELCshoUF6DEv2-6dxfc-miLMRUuGzTD86QPAlwh0NH35ED1F3VbNYc_g9l4q42IjJ74Kmdxg5VNyp75ikeUCpHkKbdwAqLlIUlS7yzPJJ2eQaLWwy19XeAZ6TqFPoBhhddBpHSSCpb_t3cABTjTtWY-KxmpKN0bvZdq57vxAXi" alt="Stage vocalist for Singing competition" class="w-20 h-16 rounded-md object-cover object-top shrink-0" data-stitch-original-src="7cb20989d63a996c===../../images/event_vocals.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Singing</h2>
+            <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Solo · Duet · Band</p>
+          </div>
+          <span class="w-8 h-8 rounded-full bg-surface-white text-on-surface-white flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <!-- COMPONENT: card-interactive -->
+        <a href="../event-detail/EventDetail.html?event=dance" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-lg bg-dark-background text-on-dark-background p-3 border border-border-navy flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:bg-secondary-navy">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7MhXYN9URD-1y8y03NwiyTGKmlpaAZnECMx1qErbNKcrKrZPHmkIfz_E5yGu5rQiOdAryvZq75lQWDu__S5bI8sT1nJ7Ku8LXT16ibPbZSJzhD2u7mR1ly2oJXRZ3ih9CnbW1ppHHpO7nVofeicJpRayYEa4GfHOlSfTdRYBS5arlD3Z_3S9WThoqLlK7WDxjIr-smqliEg254fbc7AtIDi2fu5yvW8rzQi7xgjNEqBMg" alt="Dancer performing on stage for Dance competition" class="w-20 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="e686a9f678ea2118===../../images/cat_dance.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Dance</h2>
+            <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Classical · Folk · Western</p>
+          </div>
+          <span class="w-8 h-8 rounded-full bg-surface-white text-on-surface-white flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <!-- COMPONENT: card-interactive -->
+        <a href="../event-detail/EventDetail.html?event=nukkad-natak" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-lg bg-dark-background text-on-dark-background p-3 border border-border-navy flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:bg-secondary-navy">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhWB0_5oRVuiSV6kwLiCIa9XwqEglax7Ros4Vl4huh9OKt5DPjOzG7nOQnYv0wtPEWIDthH6iQQNbQARvJpqJ4n1Vz074iSuH9evLYo2KzNMgqfmao_wOBKa9LDJqy6kbqpyUvk4di6rXufISGb6elPYBuBR8r03WoLG_NHLX2yAc6zUN8KJ47zWsgk-fNSFYFhzgG7TT0m_q48mNz1uXUWbioxm9FEzU7bNJv9ZvOqmaUsoQBKTeUOVN0lQ" alt="College students performing Nukkad Natak street play" class="w-20 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="b08e2cf801c6813a===../../images/event_nukkad_natak.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Theatre &amp; Nukkad</h2>
+            <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Street Play · Mono-Act · Stage</p>
+          </div>
+          <span class="w-8 h-8 rounded-full bg-surface-white text-on-surface-white flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <!-- COMPONENT: card-interactive -->
+        <a href="../event-detail/EventDetail.html?event=live-art" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-lg bg-dark-background text-on-dark-background p-3 border border-border-navy flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:bg-secondary-navy">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2snVUTR636EYeXQQUKRM_KStp0MHAB6Jgp_ou5f6Il4KNPxbCd8JL1hK7ZTRreLgFR9OmDOMwi0CFR_TFcJ0vaUpc1tFR-ViHddc9mH4hJW6LAtS6eMtUk57_CKRWPOFyUkcjtnthGYOvLy86bbE9OyeP3OsZAKyIzK56loCsSnS_4rROp7jS_VemPyLlb21YaF3Av28m2Pm54eAWw2BL6PC72AzPuTGowFwtvbveI0dv_TrZViDR" alt="Student artist painting on canvas for Fine Arts competition" class="w-20 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="99f8f87748770967===../../images/event_live_art.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Fine Arts</h2>
+            <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Canvas · Sketching · Rangoli</p>
+          </div>
+          <span class="w-8 h-8 rounded-full bg-surface-white text-on-surface-white flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <!-- COMPONENT: card-interactive -->
+        <a href="../event-detail/EventDetail.html?event=fashion" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-lg bg-dark-background text-on-dark-background p-3 border border-border-navy flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:bg-secondary-navy">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRYaS6jK6U1-DHZ5UtawA-PTkUbmVQ7yAmsZyUGw1DhSvOV-gH91ioLhGATrLNo_Tdc7EuoHvGEOpQVv0BxDun2fk1qlWe8X_43Ftar2w60P5vD6ZdDeAlzdQ1qJSoGvTx1NM4ejgv-wLrOytSIqHSDT489aKVfvJlgII4EYG_CByuVlIUj4IJWv8kRj-fR6u3Cr6AHZQLufcqglSyaGSZ_UdR2C54OzzrBMMWFV8VcCMhRyg" alt="Runway model for Fashion competition" class="w-20 h-16 rounded-md object-cover object-top shrink-0" data-stitch-original-src="e37ec28602e48b22===../../images/cat_fashion.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Fashion Walk</h2>
+            <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Couture · Ethnic · Fusion</p>
+          </div>
+          <span class="w-8 h-8 rounded-full bg-surface-white text-on-surface-white flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+
+        <!-- COMPONENT: card-interactive -->
+        <a href="../event-detail/EventDetail.html?event=photography" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="w-full rounded-lg bg-dark-background text-on-dark-background p-3 border border-border-navy flex items-center gap-3 transition-colors duration-state-change ease-state-change hover:bg-secondary-navy">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlQ6tbIfX377OUAsVqJ9W_gclt7AGObKPhpdoTdPFchZZXjPzLiiJ2wndqkMfhXKR2zzMMG02TzCAK6Vxt7fRcZSMQ8KES3IbgKIfbrs5Gxm_EvFWJxZYW3VNX3OUFmWVUWMVvpL47kLmGZaxNDmn1MflBw_CfLbsVQr8PAvgkRFWt855EyxypEop7OaE9rZA27FUdth4Np2P3c8yudkHwnxaf2EycoD98ctvgT17ynEdAREeEsRrW" alt="DSLR camera for Photography competition" class="w-20 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="b00e16cb43b64040===../../images/cat_photography.jpg">
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Photography</h2>
+            <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">On-Spot · Photo Essay</p>
+          </div>
+          <span class="w-8 h-8 rounded-full bg-surface-white text-on-surface-white flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Organiser Credit Strip -->
+      <section class="rounded-lg bg-light-background p-4 border border-border-light flex items-center justify-between gap-3">
+        <div class="flex flex-col gap-0.5">
+          <span class="font-title text-label-md text-on-light-background" data-design-text-token="label-md">Miranda House × NCWEB</span>
+          <span class="text-body-sm text-muted-text-light" data-design-text-token="body-sm">Organised by Prawaah · 21–23 Mar</span>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-primary-navy text-on-primary-navy text-label-sm shrink-0" data-design-text-token="label-sm">2025</span>
+      </section>
+    </main>
+
+    <!-- Persistent Bottom Navigation -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto z-30 bg-surface-white border-t border-border-light px-2 py-2">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="../home/Home.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-accent-red">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="../explore/Explore.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Explore</span>
+          </a>
+        </li>
+        <li>
+          <a href="../my-events/MyEvents.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">event_available</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">My Events</span>
+          </a>
+        </li>
+        <li>
+          <a href="../schedule/Schedule.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Schedule</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/Profile.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+
+</body></html>

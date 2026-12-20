@@ -1,0 +1,205 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log In — Malhaar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32f2d4d8784a4d68===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#09386C',
+        'on-primary-navy': '#FFFFFF',
+        'dark-background': '#061629',
+        'on-dark-background': '#FFFFFF',
+        'secondary-navy': '#102B49',
+        'on-secondary-navy': '#FFFFFF',
+        'accent-red': '#CB2124',
+        'on-accent-red': '#FFFFFF',
+        'light-background': '#F5F6F8',
+        'on-light-background': '#061629',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#061629',
+        'secondary-text': '#AAB5C4',
+        'muted-text-light': '#515F75',
+        'border-navy': '#223145',
+        'border-light': '#DFE2ED',
+        'success': '#1B8A5A',
+        'on-success': '#0B0B0B',
+        'success-tint': '#DCFCE7',
+        'on-success-tint': '#14532D',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-background text-on-dark-background font-body">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-dark-background flex flex-col relative overflow-x-hidden">
+    <!-- Subtle Flowing Crimson Fabric Accent -->
+    <div class="pointer-events-none absolute top-0 inset-x-0 h-56 overflow-hidden opacity-45">
+      <svg viewBox="0 0 390 220" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+        <path d="M-20 40C75 -15 170 95 275 35C335 0 375 20 410 -10V0H-20V40Z" fill="#CB2124" fill-opacity="0.55"></path>
+        <path d="M-20 95C95 25 190 120 315 55C360 32 390 42 410 25V0H-20V95Z" fill="#09386C" fill-opacity="0.65"></path>
+      </svg>
+    </div>
+
+    <!-- Brand Header & Signed-Out Confirmation -->
+    <header class="relative z-10 px-page-margin pt-8 pb-7 flex flex-col items-center text-center gap-4">
+      <!-- Signed-out Status Pill -->
+      <div id="logout-banner" role="status" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-secondary-navy border border-border-navy text-on-secondary-navy">
+        <span class="w-5 h-5 rounded-full bg-success-tint text-on-success-tint inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check</span>
+        </span>
+        <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">You have been logged out safely</span>
+      </div>
+
+      <div class="flex flex-col items-center gap-1 pt-2">
+        <span class="font-headline text-display-lg-mobile text-on-dark-background tracking-wide" data-design-text-token="display-lg-mobile">MALHAAR</span>
+        <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Prawaah · Miranda House × NCWEB</p>
+      </div>
+    </header>
+
+    <!-- White Auth Sheet -->
+    <main class="relative z-10 flex-1 bg-surface-white text-on-surface-white rounded-t-xl px-page-margin pt-7 pb-8 flex flex-col justify-between gap-6">
+      <div class="flex flex-col gap-5">
+        <div class="flex flex-col gap-1">
+          <h1 class="font-headline text-headline-md text-on-surface-white" data-design-text-token="headline-md">Log In</h1>
+          <p class="text-body-md text-muted-text-light text-pretty" data-design-text-token="body-md">Sign in with your college email to manage registrations and festival passes.</p>
+        </div>
+
+        <form onsubmit="handleLogin(event)" class="flex flex-col gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="text-label-md text-on-surface-white" data-design-text-token="label-md">College Email</span>
+            <div class="relative">
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">mail</span>
+              <input type="email" required value="aanya.sharma@mirandahouse.ac.in" placeholder="name@college.du.ac.in" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy">
+            </div>
+          </label>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <label for="login-password" class="text-label-md text-on-surface-white" data-design-text-token="label-md">Password</label>
+              <a href="#forgot" class="text-body-sm text-primary-navy hover:text-accent-red transition-colors duration-state-change">
+                <span data-design-text-token="body-sm">Forgot password?</span>
+              </a>
+            </div>
+            <div class="relative">
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">lock</span>
+              <input id="login-password" type="password" required value="Malhaar@2025" placeholder="Enter your password" class="w-full pl-11 pr-11 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy">
+              <button type="button" onclick="togglePassword()" aria-label="Toggle password visibility" class="absolute right-3 top-1/2 -translate-y-1/2 text-muted-text-light hover:text-primary-navy p-1">
+                <span id="eye-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full mt-1 inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-accent-red text-on-accent-red font-label transition-colors duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-navy">
+            <span class="text-label-lg" data-design-text-token="label-lg">Log In to Malhaar</span>
+          </button>
+        </form>
+
+        <div class="flex items-center gap-3">
+          <div class="h-px flex-1 bg-border-light"></div>
+          <span class="text-body-sm text-muted-text-light" data-design-text-token="body-sm">or</span>
+          <div class="h-px flex-1 bg-border-light"></div>
+        </div>
+
+        <a href="../home/Home.html" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-background border border-border-light text-on-light-background font-label transition-colors duration-state-change hover:bg-border-light/40">
+          <span class="material-symbols-outlined text-[18px] text-primary-navy" aria-hidden="true">school</span>
+          <span class="text-label-md" data-design-text-token="label-md">Continue with College ID</span>
+        </a>
+      </div>
+
+      <footer class="text-center pt-2">
+        <p class="text-body-sm text-muted-text-light" data-design-text-token="body-sm">
+          New to Malhaar?
+          <a href="../home/Home.html" class="text-primary-navy font-label hover:text-accent-red transition-colors duration-state-change">
+            <span class="text-label-md" data-design-text-token="label-md">Create Account</span>
+          </a>
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    function togglePassword() {
+      var input = document.getElementById('login-password');
+      var icon = document.getElementById('eye-icon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+
+    function handleLogin(event) {
+      event.preventDefault();
+      window.location.href = '../home/Home.html';
+    }
+  </script>
+
+
+</body></html>

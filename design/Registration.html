@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration — Malhaar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32f2d4d8784a4d68===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#09386C',
+        'on-primary-navy': '#FFFFFF',
+        'dark-background': '#061629',
+        'on-dark-background': '#FFFFFF',
+        'secondary-navy': '#102B49',
+        'on-secondary-navy': '#FFFFFF',
+        'accent-red': '#CB2124',
+        'on-accent-red': '#FFFFFF',
+        'light-background': '#F5F6F8',
+        'on-light-background': '#061629',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#061629',
+        'secondary-text': '#AAB5C4',
+        'muted-text-light': '#515F75',
+        'border-navy': '#223145',
+        'border-light': '#DFE2ED',
+        'success': '#1B8A5A',
+        'on-success': '#0B0B0B',
+        'success-tint': '#DCFCE7',
+        'on-success-tint': '#14532D',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-background text-on-dark-background font-body">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-dark-background flex flex-col relative overflow-x-hidden">
+    <!-- Top Header -->
+    <header class="px-page-margin pt-6 pb-5 flex items-center gap-3">
+      <a id="back-link" href="../event-detail/EventDetail.html?event=dance" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Event Detail" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-secondary-navy text-on-secondary-navy transition-colors duration-state-change ease-state-change hover:bg-primary-navy">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <h1 class="font-headline text-headline-md text-on-dark-background" data-design-text-token="headline-md">Registration</h1>
+    </header>
+
+    <!-- White Registration Form Sheet -->
+    <main class="flex-1 bg-surface-white text-on-surface-white rounded-t-xl px-page-margin pt-6 pb-8 flex flex-col gap-5">
+      <!-- Selected Event Summary -->
+      <div class="rounded-lg bg-light-background border border-border-light p-3 flex items-center gap-3.5">
+        <img id="reg-thumb" src="https://lh3.googleusercontent.com/aida/ALJJyrCsVEqMIScGtAff9D32HeD578Og372-YYyIM96Dkle5ewj7Vji5z8fpuISGh1DISLQxYVCIkNKsU5wqgdY6BmzO9BZ-DvfyW7IWUoP7vOtGWhEknclfghNAyYkkAvfBGatbhww7fMuAp2TOHZhYVC6khxLur7pAvKlOFvgd9xr_HufjFiUmPC5IVE2GoCWlmAShdCqW5jYYzSC1wV8vu4EzvRR38-gSQ3qdYgqIHQYK-UVoDmM" alt="Selected competition" class="w-16 h-16 rounded-md object-cover object-top shrink-0" data-stitch-original-src="2d2a33ff482c9bd8===../../images/hero_dancer.jpg">
+        <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+          <h2 id="reg-title" class="font-title text-title-md text-on-light-background" data-design-text-token="title-md">Dance Competition</h2>
+          <p id="reg-date" class="text-body-sm text-muted-text-light tabular-nums" data-design-text-token="body-sm">22nd March, 2025</p>
+        </div>
+      </div>
+
+      <!-- Participant Details -->
+      <form onsubmit="submitRegistration(event)" class="flex-1 flex flex-col justify-between gap-5">
+        <div class="flex flex-col gap-4">
+          <h3 class="font-title text-title-md text-on-surface-white" data-design-text-token="title-md">Participant Details</h3>
+
+          <!-- Individual / Team Toggle -->
+          <div class="grid grid-cols-2 gap-2 p-1 rounded-full bg-light-background border border-border-light">
+            <button type="button" id="type-individual" onclick="setEntryType(&#39;individual&#39;)" class="py-2 rounded-full bg-accent-red text-on-accent-red font-label transition-colors duration-state-change">
+              <span class="text-label-md" data-design-text-token="label-md">Individual</span>
+            </button>
+            <button type="button" id="type-team" onclick="setEntryType(&#39;team&#39;)" class="py-2 rounded-full text-muted-text-light font-label transition-colors duration-state-change hover:text-on-light-background">
+              <span class="text-label-md" data-design-text-token="label-md">Team</span>
+            </button>
+          </div>
+
+          <!-- Individual Fields -->
+          <div id="individual-fields" class="flex flex-col gap-3.5">
+            <label class="relative block">
+              <span class="sr-only">Full Name</span>
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">person</span>
+              <input type="text" required placeholder="Full Name" value="Aanya Sharma" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy">
+            </label>
+
+            <label class="relative block">
+              <span class="sr-only">College Name</span>
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">account_balance</span>
+              <input type="text" required placeholder="College Name" value="Miranda House, University of Delhi" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy">
+            </label>
+
+            <label class="relative block">
+              <span class="sr-only">Email ID</span>
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">mail</span>
+              <input type="email" required placeholder="Email ID" value="aanya.sharma@mirandahouse.ac.in" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy">
+            </label>
+
+            <label class="relative block">
+              <span class="sr-only">Phone Number</span>
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">call</span>
+              <input type="tel" required placeholder="Phone Number" value="+91 98765 43210" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy">
+            </label>
+          </div>
+
+          <!-- Team Fields -->
+          <div id="team-fields" class="hidden flex-col gap-3.5">
+            <!-- Number of Team Members -->
+            <div class="flex items-center justify-between px-3.5 py-2.5 rounded-md bg-light-background border border-border-light">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-[20px] text-muted-text-light" aria-hidden="true">groups</span>
+                <span class="text-body-md text-on-light-background" data-design-text-token="body-md">Number of Team Members</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="adjustTeamCount(-1)" aria-label="Decrease team members" class="w-7 h-7 rounded-full bg-surface-white border border-border-light text-on-surface-white inline-flex items-center justify-center transition-colors duration-state-change hover:bg-primary-navy hover:text-on-primary-navy">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+                </button>
+                <span id="team-count-display" class="w-6 text-center font-label text-label-lg text-on-light-background tabular-nums" data-design-text-token="label-lg">4</span>
+                <button type="button" onclick="adjustTeamCount(1)" aria-label="Increase team members" class="w-7 h-7 rounded-full bg-surface-white border border-border-light text-on-surface-white inline-flex items-center justify-center transition-colors duration-state-change hover:bg-primary-navy hover:text-on-primary-navy">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Name of Participants -->
+            <label class="relative block">
+              <span class="sr-only">Name of Participants</span>
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-3.5" aria-hidden="true">badge</span>
+              <textarea rows="2" placeholder="Name of Participants (comma separated)" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy resize-none">Aanya Sharma (Lead), Riya Verma, Kabir Mehta, Zara Khan</textarea>
+            </label>
+
+            <!-- Phone Numbers -->
+            <label class="relative block">
+              <span class="sr-only">Phone Numbers</span>
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">call</span>
+              <input type="tel" placeholder="Phone Numbers (Primary &amp; Alternate)" value="+91 98765 43210, +91 98112 34567" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy">
+            </label>
+
+            <!-- College Name -->
+            <label class="relative block">
+              <span class="sr-only">College Name</span>
+              <span class="material-symbols-outlined text-[20px] text-muted-text-light absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">account_balance</span>
+              <input type="text" placeholder="College Name" value="Miranda House, University of Delhi" class="w-full pl-11 pr-4 py-3 rounded-md bg-light-background border border-border-light text-body-md text-on-light-background placeholder:text-muted-text-light focus:outline-none focus:ring-2 focus:ring-primary-navy">
+            </label>
+          </div>
+
+          <label class="flex items-center gap-2.5 pt-1 cursor-pointer">
+            <input type="checkbox" required checked class="w-4 h-4 rounded text-accent-red border-border-light focus:ring-primary-navy">
+            <span class="text-body-sm text-muted-text-light" data-design-text-token="body-sm">I agree to the event rules &amp; guidelines</span>
+          </label>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <a id="submit-registration" href="RegistrationSuccess.html?event=dance" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-accent-red text-on-accent-red font-label transition-colors duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-navy">
+          <span class="text-label-lg" data-design-text-token="label-lg">Submit Registration</span>
+        </a>
+      </form>
+    </main>
+  </div>
+
+  <script data-stitch-original-script="2d2a33ff482c9bd8===../../images/hero_dancer.jpg|||530cfe05d981924a===../../images/event_group_dance.jpg|||7cb20989d63a996c===../../images/event_vocals.jpg|||7cb20989d63a996c===../../images/event_vocals.jpg|||cf9eefb980715303===../../images/event_acoustic_band.jpg|||b08e2cf801c6813a===../../images/event_nukkad_natak.jpg|||99f8f87748770967===../../images/event_live_art.jpg|||e37ec28602e48b22===../../images/cat_fashion.jpg|||b00e16cb43b64040===../../images/cat_photography.jpg">
+    var REG_EVENTS = {
+      'dance': { title: 'Dance Competition', date: '22nd March, 2025 · 2:00 PM', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCsVEqMIScGtAff9D32HeD578Og372-YYyIM96Dkle5ewj7Vji5z8fpuISGh1DISLQxYVCIkNKsU5wqgdY6BmzO9BZ-DvfyW7IWUoP7vOtGWhEknclfghNAyYkkAvfBGatbhww7fMuAp2TOHZhYVC6khxLur7pAvKlOFvgd9xr_HufjFiUmPC5IVE2GoCWlmAShdCqW5jYYzSC1wV8vu4EzvRR38-gSQ3qdYgqIHQYK-UVoDmM' },
+      'group-dance': { title: 'Footloose · Group Dance', date: '22nd March, 2025 · 4:30 PM', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDd3-sEygSHV5mtl6SKQNZKqQNcJKf_bzphiD52GJ54UzmiZtJotCGpl576toTDo57qO7_rEXhx6Ydrsf8oSFJDhHH7zVqlN-RCjqr7-skt7IYRTzsqPpl_jtHA3cvCn4sfQLwFOveby_jTlVLDAR865Ijer7yoSaWIdEJ32h774e5xOaxU4eLAycxTD-3gIReQjLb--Xc-FdDPL6R2upUyzh3ai-S8Pbc8qOBXMacXIygQutiF0KrExaNO' },
+      'singing': { title: 'Singing Competition', date: '23rd March, 2025 · 11:00 AM', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCabXcHQFgZDOJ476Inml4hFAxMOH6qlXHfiMAMq3mePTWYuyF7FltHtbtvvDkg_ewRMcJJ0mELCshoUF6DEv2-6dxfc-miLMRUuGzTD86QPAlwh0NH35ED1F3VbNYc_g9l4q42IjJ74Kmdxg5VNyp75ikeUCpHkKbdwAqLlIUlS7yzPJJ2eQaLWwy19XeAZ6TqFPoBhhddBpHSSCpb_t3cABTjTtWY-KxmpKN0bvZdq57vxAXi' },
+      'vocals': { title: 'Raga & Echoes · Vocals', date: '23rd March, 2025 · 11:00 AM', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCabXcHQFgZDOJ476Inml4hFAxMOH6qlXHfiMAMq3mePTWYuyF7FltHtbtvvDkg_ewRMcJJ0mELCshoUF6DEv2-6dxfc-miLMRUuGzTD86QPAlwh0NH35ED1F3VbNYc_g9l4q42IjJ74Kmdxg5VNyp75ikeUCpHkKbdwAqLlIUlS7yzPJJ2eQaLWwy19XeAZ6TqFPoBhhddBpHSSCpb_t3cABTjTtWY-KxmpKN0bvZdq57vxAXi' },
+      'acoustic-band': { title: 'Resonance · Acoustic Band', date: '22nd March, 2025 · 5:00 PM', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDEOLZGPH-2Aa4tpTlupLW98qpu3u2WWK9TZXVD-KWL3lusE4xptXOqcXv_8DX4HHgZh5-uKEcRKzMwyV182E_YddFoc39HoIsWx4OY_86NJPLHH_K3Yq7y1jCO4BI7Iit5sAciHOO5iMl9M0r4E2KsU0qHbfDpvJxszj5zT5_WX1DAM9792fbTFRlbC-cC0mmK_EgYbuea4MqOtyMfly7OPJCha23MKwvLV6a3ZLX-OqBvEsfWScXRoiWe8w0' },
+      'nukkad-natak': { title: 'Awaaz · Nukkad Natak', date: '21st March, 2025 · 3:00 PM', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAhWB0_5oRVuiSV6kwLiCIa9XwqEglax7Ros4Vl4huh9OKt5DPjOzG7nOQnYv0wtPEWIDthH6iQQNbQARvJpqJ4n1Vz074iSuH9evLYo2KzNMgqfmao_wOBKa9LDJqy6kbqpyUvk4di6rXufISGb6elPYBuBR8r03WoLG_NHLX2yAc6zUN8KJ47zWsgk-fNSFYFhzgG7TT0m_q48mNz1uXUWbioxm9FEzU7bNJv9ZvOqmaUsoQBKTeUOVN0lQ' },
+      'live-art': { title: 'Canvas & Ink · Live Art', date: '21st March, 2025 · 11:00 AM', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2snVUTR636EYeXQQUKRM_KStp0MHAB6Jgp_ou5f6Il4KNPxbCd8JL1hK7ZTRreLgFR9OmDOMwi0CFR_TFcJ0vaUpc1tFR-ViHddc9mH4hJW6LAtS6eMtUk57_CKRWPOFyUkcjtnthGYOvLy86bbE9OyeP3OsZAKyIzK56loCsSnS_4rROp7jS_VemPyLlb21YaF3Av28m2Pm54eAWw2BL6PC72AzPuTGowFwtvbveI0dv_TrZViDR' },
+      'fashion': { title: 'Vastra · Couture Walk', date: '23rd March, 2025 · 6:00 PM', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCRYaS6jK6U1-DHZ5UtawA-PTkUbmVQ7yAmsZyUGw1DhSvOV-gH91ioLhGATrLNo_Tdc7EuoHvGEOpQVv0BxDun2fk1qlWe8X_43Ftar2w60P5vD6ZdDeAlzdQ1qJSoGvTx1NM4ejgv-wLrOytSIqHSDT489aKVfvJlgII4EYG_CByuVlIUj4IJWv8kRj-fR6u3Cr6AHZQLufcqglSyaGSZ_UdR2C54OzzrBMMWFV8VcCMhRyg' },
+      'photography': { title: 'Shutter Story · Photo Essay', date: '21st–23rd March, 2025', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDlQ6tbIfX377OUAsVqJ9W_gclt7AGObKPhpdoTdPFchZZXjPzLiiJ2wndqkMfhXKR2zzMMG02TzCAK6Vxt7fRcZSMQ8KES3IbgKIfbrs5Gxm_EvFWJxZYW3VNX3OUFmWVUWMVvpL47kLmGZaxNDmn1MflBw_CfLbsVQr8PAvgkRFWt855EyxypEop7OaE9rZA27FUdth4Np2P3c8yudkHwnxaf2EycoD98ctvgT17ynEdAREeEsRrW' }
+    };
+
+    var currentEventKey = 'dance';
+    (function initReg() {
+      var params = new URLSearchParams(window.location.search);
+      currentEventKey = params.get('event') || 'dance';
+      var item = REG_EVENTS[currentEventKey] || REG_EVENTS['dance'];
+      document.getElementById('reg-title').textContent = item.title;
+      document.getElementById('reg-date').textContent = item.date;
+      document.getElementById('reg-thumb').src = item.img;
+      document.getElementById('back-link').href = '../event-detail/EventDetail.html?event=' + encodeURIComponent(currentEventKey);
+      document.getElementById('submit-registration').href = 'RegistrationSuccess.html?event=' + encodeURIComponent(currentEventKey);
+    })();
+
+    var teamCount = 4;
+    function adjustTeamCount(delta) {
+      teamCount = Math.max(2, Math.min(20, teamCount + delta));
+      document.getElementById('team-count-display').textContent = teamCount;
+    }
+
+    function setEntryType(type) {
+      var ind = document.getElementById('type-individual');
+      var team = document.getElementById('type-team');
+      var indFields = document.getElementById('individual-fields');
+      var teamFields = document.getElementById('team-fields');
+      if (type === 'individual') {
+        ind.className = 'py-2 rounded-full bg-accent-red text-on-accent-red font-label transition-colors duration-state-change';
+        team.className = 'py-2 rounded-full text-muted-text-light font-label transition-colors duration-state-change hover:text-on-light-background';
+        indFields.classList.remove('hidden');
+        indFields.classList.add('flex');
+        teamFields.classList.add('hidden');
+        teamFields.classList.remove('flex');
+      } else {
+        team.className = 'py-2 rounded-full bg-accent-red text-on-accent-red font-label transition-colors duration-state-change';
+        ind.className = 'py-2 rounded-full text-muted-text-light font-label transition-colors duration-state-change hover:text-on-light-background';
+        teamFields.classList.remove('hidden');
+        teamFields.classList.add('flex');
+        indFields.classList.add('hidden');
+        indFields.classList.remove('flex');
+      }
+    }
+  </script>
+
+
+</body></html>

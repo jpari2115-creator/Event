@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore — Malhaar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32f2d4d8784a4d68===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#09386C',
+        'on-primary-navy': '#FFFFFF',
+        'dark-background': '#061629',
+        'on-dark-background': '#FFFFFF',
+        'secondary-navy': '#102B49',
+        'on-secondary-navy': '#FFFFFF',
+        'accent-red': '#CB2124',
+        'on-accent-red': '#FFFFFF',
+        'light-background': '#F5F6F8',
+        'on-light-background': '#061629',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#061629',
+        'secondary-text': '#AAB5C4',
+        'muted-text-light': '#515F75',
+        'border-navy': '#223145',
+        'border-light': '#DFE2ED',
+        'success': '#1B8A5A',
+        'on-success': '#0B0B0B',
+        'success-tint': '#DCFCE7',
+        'on-success-tint': '#14532D',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-background text-on-dark-background font-body">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-dark-background flex flex-col pb-24 relative overflow-x-hidden">
+    <!-- Top Header -->
+    <header class="px-page-margin pt-6 pb-4 flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <h1 class="font-headline text-headline-md text-on-dark-background" data-design-text-token="headline-md">Explore Competitions</h1>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Filter categories" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-secondary-navy text-on-secondary-navy transition-colors duration-state-change ease-state-change hover:bg-primary-navy">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+        </button>
+      </div>
+
+      <!-- Search Bar -->
+      <label class="relative block">
+        <span class="sr-only">Search events</span>
+        <span class="material-symbols-outlined text-[20px] text-secondary-text absolute left-3.5 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+        <input id="explore-search" type="search" oninput="filterEvents()" placeholder="Search events, categories, venues..." class="w-full pl-11 pr-4 py-3 rounded-full bg-secondary-navy border border-border-navy text-body-md text-on-secondary-navy placeholder:text-secondary-text focus:outline-none focus:ring-2 focus:ring-accent-red">
+      </label>
+
+      <!-- Scrollable Filter Chips -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1">
+        <button type="button" data-filter="all" onclick="setCategoryFilter(&#39;all&#39;, this)" class="filter-chip shrink-0 px-4 py-1.5 rounded-full bg-accent-red text-on-accent-red text-label-md font-label transition-colors duration-state-change">
+          <span data-design-text-token="label-md">All Events</span>
+        </button>
+        <button type="button" data-filter="dance" onclick="setCategoryFilter(&#39;dance&#39;, this)" class="filter-chip shrink-0 px-4 py-1.5 rounded-full bg-secondary-navy border border-border-navy text-secondary-text text-label-md font-label transition-colors duration-state-change hover:text-on-dark-background">
+          <span data-design-text-token="label-md">Dance</span>
+        </button>
+        <button type="button" data-filter="music" onclick="setCategoryFilter(&#39;music&#39;, this)" class="filter-chip shrink-0 px-4 py-1.5 rounded-full bg-secondary-navy border border-border-navy text-secondary-text text-label-md font-label transition-colors duration-state-change hover:text-on-dark-background">
+          <span data-design-text-token="label-md">Music</span>
+        </button>
+        <button type="button" data-filter="theatre" onclick="setCategoryFilter(&#39;theatre&#39;, this)" class="filter-chip shrink-0 px-4 py-1.5 rounded-full bg-secondary-navy border border-border-navy text-secondary-text text-label-md font-label transition-colors duration-state-change hover:text-on-dark-background">
+          <span data-design-text-token="label-md">Theatre</span>
+        </button>
+        <button type="button" data-filter="arts" onclick="setCategoryFilter(&#39;arts&#39;, this)" class="filter-chip shrink-0 px-4 py-1.5 rounded-full bg-secondary-navy border border-border-navy text-secondary-text text-label-md font-label transition-colors duration-state-change hover:text-on-dark-background">
+          <span data-design-text-token="label-md">Fine Arts</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2-Column Category Grid + Scrollable Events List -->
+    <main class="flex-1 px-page-margin flex flex-col gap-6">
+      <section class="flex flex-col gap-3">
+        <h2 class="font-title text-headline-sm text-on-dark-background" data-design-text-token="headline-sm">Categories</h2>
+        <div class="grid grid-cols-2 gap-3.5">
+          <!-- Dance -->
+          <a href="#events-list" onclick="setCategoryFilter(&#39;dance&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="relative aspect-square rounded-lg bg-dark-background overflow-hidden border border-border-navy group">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7MhXYN9URD-1y8y03NwiyTGKmlpaAZnECMx1qErbNKcrKrZPHmkIfz_E5yGu5rQiOdAryvZq75lQWDu__S5bI8sT1nJ7Ku8LXT16ibPbZSJzhD2u7mR1ly2oJXRZ3ih9CnbW1ppHHpO7nVofeicJpRayYEa4GfHOlSfTdRYBS5arlD3Z_3S9WThoqLlK7WDxjIr-smqliEg254fbc7AtIDi2fu5yvW8rzQi7xgjNEqBMg" alt="Dance competitions" class="w-full h-full object-cover" data-stitch-original-src="e686a9f678ea2118===../../images/cat_dance.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-background/90 via-dark-background/20 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-3 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Dance</h3>
+              <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">4 events</span>
+            </div>
+          </a>
+
+          <!-- Music -->
+          <a href="#events-list" onclick="setCategoryFilter(&#39;music&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="relative aspect-square rounded-lg bg-dark-background overflow-hidden border border-border-navy group">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeUnSWYNpbqAjjPsSnTx-vJqI8pi7xvaPXLHNQ_SOq29sNsDbczQldcZqesZjXinNSlefLwqw_JQ5U_doCgHNymP3sPkG3nrT42t5VzMjftkfMBCJD2g5xP7B74HfHfOsoQiWhF2iK1C98Zc4goxVDcfnPcwahTki1RYi-_R2mZNX9DDDcgTT6BtbHHdipJDj9JCaAqKtdZGb1XOOv-mCPkJFX0G5udI7TSwC-SKnfQ8yR" alt="Music competitions" class="w-full h-full object-cover" data-stitch-original-src="9a53ce745ab4b1f3===../../images/cat_music.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-background/90 via-dark-background/20 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-3 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Music</h3>
+              <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">5 events</span>
+            </div>
+          </a>
+
+          <!-- Theatre -->
+          <a href="#events-list" onclick="setCategoryFilter(&#39;theatre&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="relative aspect-square rounded-lg bg-dark-background overflow-hidden border border-border-navy group">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5EahAx3x3Sd1DD5URxjviQMo8P7IzYpTMQgZtfhRj46-0oYAcRNYrp6iIDcDGsLmUUmuLQCmhSJgaRQ2ONoFNagwvY50_9xBvxiUU-5dy9OZmFrg8kaWQcb4WTIZ0-RNBacszRgDolKM3BDvP-6IY_qx9T_LTYW7p9ISye8qNtEdF8DQNsO-CO-d8AKlq8Q2WHWem1-obuSH2k9fOsU-OYl1_IaRJAlyC-cdw1Xbc7viw3Q" alt="Theatre competitions" class="w-full h-full object-cover" data-stitch-original-src="b3dcae5b8f588606===../../images/cat_theatre.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-background/90 via-dark-background/20 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-3 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Theatre</h3>
+              <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">3 events</span>
+            </div>
+          </a>
+
+          <!-- Fine Arts -->
+          <a href="#events-list" onclick="setCategoryFilter(&#39;arts&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="relative aspect-square rounded-lg bg-dark-background overflow-hidden border border-border-navy group">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPApl24NQJ7tGsoCVva00-MqA_EsKi_frySB4TBvZSL0pccbSYPHmt7epTxdAPk-Wqv_7goccTgkNO2AYdNLNGX2EKQvxqNSzY8ENA4XlMqMpQY6Sb9jVkcryttx0iR8MjpN9p1z9E92zups-FfgfkEmJJjHuPt8VahZUzbopNcVZ1HmHgZfKIJnqyKOigl33rHM_uWd2PJcUrksCXS7L11esHgYNRHTDy0XYHxXCTw4zgEGaJ-w" alt="Fine Arts competitions" class="w-full h-full object-cover" data-stitch-original-src="83ab29b53ad8858b===../../images/cat_fine_arts.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-background/90 via-dark-background/20 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-3 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Fine Arts</h3>
+              <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">4 events</span>
+            </div>
+          </a>
+
+          <!-- Fashion -->
+          <a href="#events-list" onclick="setCategoryFilter(&#39;all&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="relative aspect-square rounded-lg bg-dark-background overflow-hidden border border-border-navy group">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRYaS6jK6U1-DHZ5UtawA-PTkUbmVQ7yAmsZyUGw1DhSvOV-gH91ioLhGATrLNo_Tdc7EuoHvGEOpQVv0BxDun2fk1qlWe8X_43Ftar2w60P5vD6ZdDeAlzdQ1qJSoGvTx1NM4ejgv-wLrOytSIqHSDT489aKVfvJlgII4EYG_CByuVlIUj4IJWv8kRj-fR6u3Cr6AHZQLufcqglSyaGSZ_UdR2C54OzzrBMMWFV8VcCMhRyg" alt="Fashion competitions" class="w-full h-full object-cover object-top" data-stitch-original-src="e37ec28602e48b22===../../images/cat_fashion.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-background/90 via-dark-background/20 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-3 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Fashion</h3>
+              <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">2 events</span>
+            </div>
+          </a>
+
+          <!-- Photography -->
+          <a href="#events-list" onclick="setCategoryFilter(&#39;arts&#39;)" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="relative aspect-square rounded-lg bg-dark-background overflow-hidden border border-border-navy group">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlQ6tbIfX377OUAsVqJ9W_gclt7AGObKPhpdoTdPFchZZXjPzLiiJ2wndqkMfhXKR2zzMMG02TzCAK6Vxt7fRcZSMQ8KES3IbgKIfbrs5Gxm_EvFWJxZYW3VNX3OUFmWVUWMVvpL47kLmGZaxNDmn1MflBw_CfLbsVQr8PAvgkRFWt855EyxypEop7OaE9rZA27FUdth4Np2P3c8yudkHwnxaf2EycoD98ctvgT17ynEdAREeEsRrW" alt="Photography competitions" class="w-full h-full object-cover" data-stitch-original-src="b00e16cb43b64040===../../images/cat_photography.jpg">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-background/90 via-dark-background/20 to-transparent"></div>
+            <div class="absolute bottom-0 inset-x-0 p-3 flex flex-col gap-0.5">
+              <h3 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Photography</h3>
+              <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">3 events</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- All Competitions List -->
+      <section id="events-list" class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-headline-sm text-on-dark-background" data-design-text-token="headline-sm">All Competitions</h2>
+          <span class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">8 open</span>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <a href="../event-detail/EventDetail.html?event=dance" data-category="dance" class="event-card rounded-lg bg-secondary-navy border border-border-navy p-3.5 flex items-center gap-3.5 hover:bg-primary-navy/60 transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7MhXYN9URD-1y8y03NwiyTGKmlpaAZnECMx1qErbNKcrKrZPHmkIfz_E5yGu5rQiOdAryvZq75lQWDu__S5bI8sT1nJ7Ku8LXT16ibPbZSJzhD2u7mR1ly2oJXRZ3ih9CnbW1ppHHpO7nVofeicJpRayYEa4GfHOlSfTdRYBS5arlD3Z_3S9WThoqLlK7WDxjIr-smqliEg254fbc7AtIDi2fu5yvW8rzQi7xgjNEqBMg" alt="Nritya Tarang" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="e686a9f678ea2118===../../images/cat_dance.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Nritya Tarang · Classical</h3>
+              <p class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">22 Mar · 2:00 PM · Main Auditorium</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-accent-red text-on-accent-red text-label-sm shrink-0" data-design-text-token="label-sm">Solo</span>
+          </a>
+
+          <a href="../event-detail/EventDetail.html?event=group-dance" data-category="dance" class="event-card rounded-lg bg-secondary-navy border border-border-navy p-3.5 flex items-center gap-3.5 hover:bg-primary-navy/60 transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDd3-sEygSHV5mtl6SKQNZKqQNcJKf_bzphiD52GJ54UzmiZtJotCGpl576toTDo57qO7_rEXhx6Ydrsf8oSFJDhHH7zVqlN-RCjqr7-skt7IYRTzsqPpl_jtHA3cvCn4sfQLwFOveby_jTlVLDAR865Ijer7yoSaWIdEJ32h774e5xOaxU4eLAycxTD-3gIReQjLb--Xc-FdDPL6R2upUyzh3ai-S8Pbc8qOBXMacXIygQutiF0KrExaNO" alt="Footloose Western Group" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="530cfe05d981924a===../../images/event_group_dance.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Footloose · Group Dance</h3>
+              <p class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">22 Mar · 4:30 PM · Main Stage</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-primary-navy text-on-primary-navy text-label-sm shrink-0" data-design-text-token="label-sm">Team</span>
+          </a>
+
+          <a href="../event-detail/EventDetail.html?event=vocals" data-category="music" class="event-card rounded-lg bg-secondary-navy border border-border-navy p-3.5 flex items-center gap-3.5 hover:bg-primary-navy/60 transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCabXcHQFgZDOJ476Inml4hFAxMOH6qlXHfiMAMq3mePTWYuyF7FltHtbtvvDkg_ewRMcJJ0mELCshoUF6DEv2-6dxfc-miLMRUuGzTD86QPAlwh0NH35ED1F3VbNYc_g9l4q42IjJ74Kmdxg5VNyp75ikeUCpHkKbdwAqLlIUlS7yzPJJ2eQaLWwy19XeAZ6TqFPoBhhddBpHSSCpb_t3cABTjTtWY-KxmpKN0bvZdq57vxAXi" alt="Raga &amp; Echoes" class="w-16 h-16 rounded-md object-cover object-top shrink-0" data-stitch-original-src="7cb20989d63a996c===../../images/event_vocals.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Raga &amp; Echoes · Vocals</h3>
+              <p class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">23 Mar · 11:00 AM · Main Stage</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-accent-red text-on-accent-red text-label-sm shrink-0" data-design-text-token="label-sm">Solo</span>
+          </a>
+
+          <a href="../event-detail/EventDetail.html?event=acoustic-band" data-category="music" class="event-card rounded-lg bg-secondary-navy border border-border-navy p-3.5 flex items-center gap-3.5 hover:bg-primary-navy/60 transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEOLZGPH-2Aa4tpTlupLW98qpu3u2WWK9TZXVD-KWL3lusE4xptXOqcXv_8DX4HHgZh5-uKEcRKzMwyV182E_YddFoc39HoIsWx4OY_86NJPLHH_K3Yq7y1jCO4BI7Iit5sAciHOO5iMl9M0r4E2KsU0qHbfDpvJxszj5zT5_WX1DAM9792fbTFRlbC-cC0mmK_EgYbuea4MqOtyMfly7OPJCha23MKwvLV6a3ZLX-OqBvEsfWScXRoiWe8w0" alt="Resonance Battle of Bands" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="cf9eefb980715303===../../images/event_acoustic_band.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Resonance · Acoustic Band</h3>
+              <p class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">22 Mar · 5:00 PM · Main Auditorium</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-primary-navy text-on-primary-navy text-label-sm shrink-0" data-design-text-token="label-sm">Band</span>
+          </a>
+
+          <a href="../event-detail/EventDetail.html?event=nukkad-natak" data-category="theatre" class="event-card rounded-lg bg-secondary-navy border border-border-navy p-3.5 flex items-center gap-3.5 hover:bg-primary-navy/60 transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhWB0_5oRVuiSV6kwLiCIa9XwqEglax7Ros4Vl4huh9OKt5DPjOzG7nOQnYv0wtPEWIDthH6iQQNbQARvJpqJ4n1Vz074iSuH9evLYo2KzNMgqfmao_wOBKa9LDJqy6kbqpyUvk4di6rXufISGb6elPYBuBR8r03WoLG_NHLX2yAc6zUN8KJ47zWsgk-fNSFYFhzgG7TT0m_q48mNz1uXUWbioxm9FEzU7bNJv9ZvOqmaUsoQBKTeUOVN0lQ" alt="Awaaz Nukkad Natak" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="b08e2cf801c6813a===../../images/event_nukkad_natak.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Awaaz · Nukkad Natak</h3>
+              <p class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">21 Mar · 3:00 PM · NCWEB Amphitheatre</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-primary-navy text-on-primary-navy text-label-sm shrink-0" data-design-text-token="label-sm">Team</span>
+          </a>
+
+          <a href="../event-detail/EventDetail.html?event=live-art" data-category="arts" class="event-card rounded-lg bg-secondary-navy border border-border-navy p-3.5 flex items-center gap-3.5 hover:bg-primary-navy/60 transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2snVUTR636EYeXQQUKRM_KStp0MHAB6Jgp_ou5f6Il4KNPxbCd8JL1hK7ZTRreLgFR9OmDOMwi0CFR_TFcJ0vaUpc1tFR-ViHddc9mH4hJW6LAtS6eMtUk57_CKRWPOFyUkcjtnthGYOvLy86bbE9OyeP3OsZAKyIzK56loCsSnS_4rROp7jS_VemPyLlb21YaF3Av28m2Pm54eAWw2BL6PC72AzPuTGowFwtvbveI0dv_TrZViDR" alt="Canvas &amp; Ink" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="99f8f87748770967===../../images/event_live_art.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Canvas &amp; Ink · Live Art</h3>
+              <p class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">21 Mar · 11:00 AM · Front Lawns</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-accent-red text-on-accent-red text-label-sm shrink-0" data-design-text-token="label-sm">Solo</span>
+          </a>
+
+          <a href="../event-detail/EventDetail.html?event=fashion" data-category="all" class="event-card rounded-lg bg-secondary-navy border border-border-navy p-3.5 flex items-center gap-3.5 hover:bg-primary-navy/60 transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRYaS6jK6U1-DHZ5UtawA-PTkUbmVQ7yAmsZyUGw1DhSvOV-gH91ioLhGATrLNo_Tdc7EuoHvGEOpQVv0BxDun2fk1qlWe8X_43Ftar2w60P5vD6ZdDeAlzdQ1qJSoGvTx1NM4ejgv-wLrOytSIqHSDT489aKVfvJlgII4EYG_CByuVlIUj4IJWv8kRj-fR6u3Cr6AHZQLufcqglSyaGSZ_UdR2C54OzzrBMMWFV8VcCMhRyg" alt="Vastra Couture Walk" class="w-16 h-16 rounded-md object-cover object-top shrink-0" data-stitch-original-src="e37ec28602e48b22===../../images/cat_fashion.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Vastra · Couture Walk</h3>
+              <p class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">23 Mar · 6:00 PM · Main Stage</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-primary-navy text-on-primary-navy text-label-sm shrink-0" data-design-text-token="label-sm">Team</span>
+          </a>
+
+          <a href="../event-detail/EventDetail.html?event=photography" data-category="arts" class="event-card rounded-lg bg-secondary-navy border border-border-navy p-3.5 flex items-center gap-3.5 hover:bg-primary-navy/60 transition-colors duration-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlQ6tbIfX377OUAsVqJ9W_gclt7AGObKPhpdoTdPFchZZXjPzLiiJ2wndqkMfhXKR2zzMMG02TzCAK6Vxt7fRcZSMQ8KES3IbgKIfbrs5Gxm_EvFWJxZYW3VNX3OUFmWVUWMVvpL47kLmGZaxNDmn1MflBw_CfLbsVQr8PAvgkRFWt855EyxypEop7OaE9rZA27FUdth4Np2P3c8yudkHwnxaf2EycoD98ctvgT17ynEdAREeEsRrW" alt="Shutter Story" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="b00e16cb43b64040===../../images/cat_photography.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Shutter Story · Photo Essay</h3>
+              <p class="text-body-sm text-secondary-text tabular-nums" data-design-text-token="body-sm">21–23 Mar · Campus Wide</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-accent-red text-on-accent-red text-label-sm shrink-0" data-design-text-token="label-sm">Solo</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Persistent Bottom Navigation -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto z-30 bg-surface-white border-t border-border-light px-2 py-2">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="../home/Home.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="../explore/Explore.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-accent-red">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">search</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Explore</span>
+          </a>
+        </li>
+        <li>
+          <a href="../my-events/MyEvents.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">event_available</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">My Events</span>
+          </a>
+        </li>
+        <li>
+          <a href="../schedule/Schedule.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Schedule</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/Profile.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    var activeFilter = 'all';
+
+    function setCategoryFilter(cat, clickedBtn) {
+      activeFilter = cat;
+      var chips = document.querySelectorAll('.filter-chip');
+      chips.forEach(function (chip) {
+        if (chip.getAttribute('data-filter') === cat) {
+          chip.className = 'filter-chip shrink-0 px-4 py-1.5 rounded-full bg-accent-red text-on-accent-red text-label-md font-label transition-colors duration-state-change';
+        } else {
+          chip.className = 'filter-chip shrink-0 px-4 py-1.5 rounded-full bg-secondary-navy border border-border-navy text-secondary-text text-label-md font-label transition-colors duration-state-change hover:text-on-dark-background';
+        }
+      });
+      filterEvents();
+    }
+
+    function filterEvents() {
+      var q = (document.getElementById('explore-search').value || '').toLowerCase();
+      var cards = document.querySelectorAll('.event-card');
+      cards.forEach(function (card) {
+        var cat = card.getAttribute('data-category');
+        var text = card.textContent.toLowerCase();
+        var matchCat = activeFilter === 'all' || cat === activeFilter;
+        var matchQuery = !q || text.indexOf(q) !== -1;
+        card.style.display = (matchCat && matchQuery) ? 'flex' : 'none';
+      });
+    }
+  </script>
+
+
+</body></html>

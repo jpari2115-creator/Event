@@ -1,0 +1,254 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule — Malhaar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32f2d4d8784a4d68===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#09386C',
+        'on-primary-navy': '#FFFFFF',
+        'dark-background': '#061629',
+        'on-dark-background': '#FFFFFF',
+        'secondary-navy': '#102B49',
+        'on-secondary-navy': '#FFFFFF',
+        'accent-red': '#CB2124',
+        'on-accent-red': '#FFFFFF',
+        'light-background': '#F5F6F8',
+        'on-light-background': '#061629',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#061629',
+        'secondary-text': '#AAB5C4',
+        'muted-text-light': '#515F75',
+        'border-navy': '#223145',
+        'border-light': '#DFE2ED',
+        'success': '#1B8A5A',
+        'on-success': '#0B0B0B',
+        'success-tint': '#DCFCE7',
+        'on-success-tint': '#14532D',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-background text-on-dark-background font-body">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-dark-background flex flex-col pb-24 relative overflow-x-hidden">
+    <!-- Header & Date Selector -->
+    <header class="px-page-margin pt-6 pb-6 flex flex-col gap-5">
+      <div class="flex items-center justify-between">
+        <h1 class="font-headline text-headline-md text-on-dark-background" data-design-text-token="headline-md">Event Schedule</h1>
+        <span class="px-3 py-1 rounded-full bg-secondary-navy border border-border-navy text-label-sm text-secondary-text" data-design-text-token="label-sm">Miranda House</span>
+      </div>
+
+      <!-- 3-Day Date Selector -->
+      <div role="tablist" aria-label="Festival dates" class="grid grid-cols-3 gap-2.5 tabular-nums">
+        <button role="tab" id="day-21" aria-selected="false" onclick="selectDay(&#39;21&#39;)" class="py-3 px-2 rounded-md bg-secondary-navy border border-border-navy text-on-secondary-navy flex flex-col items-center gap-0.5 transition-colors duration-state-change">
+          <span class="font-title text-title-md" data-design-text-token="title-md">21 Mar</span>
+          <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Fri</span>
+        </button>
+
+        <button role="tab" id="day-22" aria-selected="true" onclick="selectDay(&#39;22&#39;)" class="py-3 px-2 rounded-md bg-accent-red text-on-accent-red flex flex-col items-center gap-0.5 transition-colors duration-state-change">
+          <span class="font-title text-title-md" data-design-text-token="title-md">22 Mar</span>
+          <span class="text-body-sm text-on-accent-red" data-design-text-token="body-sm">Sat</span>
+        </button>
+
+        <button role="tab" id="day-23" aria-selected="false" onclick="selectDay(&#39;23&#39;)" class="py-3 px-2 rounded-md bg-secondary-navy border border-border-navy text-on-secondary-navy flex flex-col items-center gap-0.5 transition-colors duration-state-change">
+          <span class="font-title text-title-md" data-design-text-token="title-md">23 Mar</span>
+          <span class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Sun</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Timeline Content -->
+    <main class="flex-1 px-page-margin relative z-10">
+      <!-- Day 22 (Active) -->
+      <div id="timeline-22" class="relative pl-7 flex flex-col gap-7 border-l-2 border-border-navy ml-2.5">
+        <div class="relative flex flex-col gap-1">
+          <span class="absolute -left-[35px] top-1 w-3.5 h-3.5 rounded-full bg-accent-red ring-4 ring-dark-background"></span>
+          <span class="text-label-md text-on-dark-background tabular-nums" data-design-text-token="label-md">10:00 AM</span>
+          <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Inauguration Ceremony</h2>
+          <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Main Stage · Lamp Lighting &amp; Prawaah Welcome</p>
+        </div>
+
+        <div class="relative flex flex-col gap-1">
+          <span class="absolute -left-[35px] top-1 w-3.5 h-3.5 rounded-full bg-accent-red ring-4 ring-dark-background"></span>
+          <span class="text-label-md text-on-dark-background tabular-nums" data-design-text-token="label-md">2:00 PM</span>
+          <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Dance Competition</h2>
+          <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Main Auditorium · Classical, Folk &amp; Western</p>
+        </div>
+
+        <div class="relative flex flex-col gap-1">
+          <span class="absolute -left-[35px] top-1 w-3.5 h-3.5 rounded-full bg-accent-red ring-4 ring-dark-background"></span>
+          <span class="text-label-md text-on-dark-background tabular-nums" data-design-text-token="label-md">5:00 PM</span>
+          <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Music Competitions</h2>
+          <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Main Auditorium · Indian &amp; Western Vocals</p>
+        </div>
+      </div>
+
+      <!-- Day 21 -->
+      <div id="timeline-21" class="hidden relative pl-7 flex-col gap-7 border-l-2 border-border-navy ml-2.5">
+        <div class="relative flex flex-col gap-1">
+          <span class="absolute -left-[35px] top-1 w-3.5 h-3.5 rounded-full bg-accent-red ring-4 ring-dark-background"></span>
+          <span class="text-label-md text-on-dark-background tabular-nums" data-design-text-token="label-md">11:00 AM</span>
+          <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Fine Arts &amp; Rangoli</h2>
+          <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Front Lawns · On-the-spot Sketching</p>
+        </div>
+
+        <div class="relative flex flex-col gap-1">
+          <span class="absolute -left-[35px] top-1 w-3.5 h-3.5 rounded-full bg-accent-red ring-4 ring-dark-background"></span>
+          <span class="text-label-md text-on-dark-background tabular-nums" data-design-text-token="label-md">3:00 PM</span>
+          <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Street Play Preliminaries</h2>
+          <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">NCWEB Amphitheatre · Nukkad Natak</p>
+        </div>
+      </div>
+
+      <!-- Day 23 -->
+      <div id="timeline-23" class="hidden relative pl-7 flex-col gap-7 border-l-2 border-border-navy ml-2.5">
+        <div class="relative flex flex-col gap-1">
+          <span class="absolute -left-[35px] top-1 w-3.5 h-3.5 rounded-full bg-accent-red ring-4 ring-dark-background"></span>
+          <span class="text-label-md text-on-dark-background tabular-nums" data-design-text-token="label-md">11:00 AM</span>
+          <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Singing Finals</h2>
+          <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Main Stage · Solo &amp; Acoustic Bands</p>
+        </div>
+
+        <div class="relative flex flex-col gap-1">
+          <span class="absolute -left-[35px] top-1 w-3.5 h-3.5 rounded-full bg-accent-red ring-4 ring-dark-background"></span>
+          <span class="text-label-md text-on-dark-background tabular-nums" data-design-text-token="label-md">6:00 PM</span>
+          <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">Fashion Walk &amp; Valedictory</h2>
+          <p class="text-body-sm text-secondary-text" data-design-text-token="body-sm">Main Stage · Couture &amp; Prize Distribution</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Subtle Flowing Crimson Fabric Accent -->
+    <div class="pointer-events-none fixed bottom-16 inset-x-0 max-w-md mx-auto h-28 overflow-hidden opacity-40">
+      <svg viewBox="0 0 390 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+        <path d="M-20 110C60 40 160 95 250 45C315 10 365 25 410 5V120H-20V110Z" fill="#CB2124" fill-opacity="0.45"></path>
+        <path d="M-20 120C90 65 200 110 295 60C345 35 385 45 410 30V120H-20Z" fill="#09386C" fill-opacity="0.6"></path>
+      </svg>
+    </div>
+
+    <!-- Persistent Bottom Navigation -->
+    <nav aria-label="Primary Navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto z-30 bg-surface-white border-t border-border-light px-2 py-2">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="../home/Home.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="../explore/Explore.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Explore</span>
+          </a>
+        </li>
+        <li>
+          <a href="../my-events/MyEvents.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">event_available</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">My Events</span>
+          </a>
+        </li>
+        <li>
+          <a href="../schedule/Schedule.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-accent-red">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">calendar_month</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Schedule</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/Profile.html" class="flex flex-col items-center gap-0.5 text-muted-text-light hover:text-primary-navy transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span class="text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    function selectDay(day) {
+      ['21', '22', '23'].forEach(function (d) {
+        var btn = document.getElementById('day-' + d);
+        var timeline = document.getElementById('timeline-' + d);
+        if (d === day) {
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = 'py-3 px-2 rounded-md bg-accent-red text-on-accent-red flex flex-col items-center gap-0.5 transition-colors duration-state-change';
+          btn.querySelectorAll('span')[1].className = 'text-body-sm text-on-accent-red';
+          timeline.classList.remove('hidden');
+          timeline.classList.add('flex');
+        } else {
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = 'py-3 px-2 rounded-md bg-secondary-navy border border-border-navy text-on-secondary-navy flex flex-col items-center gap-0.5 transition-colors duration-state-change';
+          btn.querySelectorAll('span')[1].className = 'text-body-sm text-secondary-text';
+          timeline.classList.add('hidden');
+          timeline.classList.remove('flex');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

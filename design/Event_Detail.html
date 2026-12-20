@@ -1,0 +1,344 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Detail — Malhaar</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="32f2d4d8784a4d68===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#09386C',
+        'on-primary-navy': '#FFFFFF',
+        'dark-background': '#061629',
+        'on-dark-background': '#FFFFFF',
+        'secondary-navy': '#102B49',
+        'on-secondary-navy': '#FFFFFF',
+        'accent-red': '#CB2124',
+        'on-accent-red': '#FFFFFF',
+        'light-background': '#F5F6F8',
+        'on-light-background': '#061629',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#061629',
+        'secondary-text': '#AAB5C4',
+        'muted-text-light': '#515F75',
+        'border-navy': '#223145',
+        'border-light': '#DFE2ED',
+        'success': '#1B8A5A',
+        'on-success': '#0B0B0B',
+        'success-tint': '#DCFCE7',
+        'on-success-tint': '#14532D',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-background text-on-dark-background font-body">
+  <div class="min-h-screen w-full max-w-md mx-auto bg-dark-background flex flex-col justify-between relative overflow-x-hidden pb-24">
+    <!-- Hero Image + Contextual Top Bar -->
+    <header class="relative w-full">
+      <img id="event-hero" src="https://lh3.googleusercontent.com/aida/ALJJyrCsVEqMIScGtAff9D32HeD578Og372-YYyIM96Dkle5ewj7Vji5z8fpuISGh1DISLQxYVCIkNKsU5wqgdY6BmzO9BZ-DvfyW7IWUoP7vOtGWhEknclfghNAyYkkAvfBGatbhww7fMuAp2TOHZhYVC6khxLur7pAvKlOFvgd9xr_HufjFiUmPC5IVE2GoCWlmAShdCqW5jYYzSC1wV8vu4EzvRR38-gSQ3qdYgqIHQYK-UVoDmM" alt="Dance Competition" class="w-full h-72 object-cover object-top" data-stitch-original-src="2d2a33ff482c9bd8===../../images/hero_dancer.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-dark-background/50 via-transparent to-dark-background"></div>
+
+      <div class="absolute top-0 inset-x-0 px-page-margin pt-4 flex items-center justify-between">
+        <a href="../explore/Explore.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Explore" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-secondary-navy text-on-secondary-navy transition-colors duration-state-change ease-state-change hover:bg-primary-navy">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Share competition" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-secondary-navy text-on-secondary-navy transition-colors duration-state-change ease-state-change hover:bg-primary-navy">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">ios_share</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Competition Details -->
+    <main class="flex-1 px-page-margin -mt-6 relative z-10 flex flex-col gap-5">
+      <div class="flex flex-col gap-1">
+        <h1 id="event-title" class="font-headline text-headline-lg text-on-dark-background" data-design-text-token="headline-lg">Dance Competition</h1>
+        <p id="event-subtitle" class="text-body-md text-secondary-text" data-design-text-token="body-md">Classical | Folk | Western</p>
+      </div>
+
+      <!-- COMPONENT: list-leading-icon -->
+      <ul data-component-id="list-leading-icon" data-component-type="list" data-component-variant="with-leading-icon" class="flex flex-col gap-3">
+        <li class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-[20px] text-secondary-text" aria-hidden="true">calendar_today</span>
+          <span id="event-date" class="text-body-md text-on-dark-background tabular-nums" data-design-text-token="body-md">22nd March, 2025 · 2:00 PM</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-[20px] text-secondary-text" aria-hidden="true">location_on</span>
+          <span id="event-venue" class="text-body-md text-on-dark-background" data-design-text-token="body-md">Main Auditorium</span>
+        </li>
+        <li class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-[20px] text-secondary-text" aria-hidden="true">group</span>
+          <span id="event-format" class="text-body-md text-on-dark-background" data-design-text-token="body-md">Solo / Group</span>
+        </li>
+      </ul>
+
+      <div class="h-px bg-border-navy"></div>
+
+      <!-- About the Event -->
+      <section class="flex flex-col gap-2">
+        <h2 class="font-title text-title-md text-on-dark-background" data-design-text-token="title-md">About the Event</h2>
+        <p id="event-about" class="text-body-md text-secondary-text text-pretty" data-design-text-token="body-md">
+          Showcase your rhythm, grace and creativity in our Dance Competition at Miranda House. Open to soloists and college troupes across classical, folk, and western styles.
+        </p>
+      </section>
+
+      <!-- Rules & Guidelines Accordion -->
+      <section class="rounded-lg bg-secondary-navy border border-border-navy">
+        <button type="button" onclick="toggleRules()" aria-expanded="false" aria-controls="rules-content" class="w-full px-4 py-3.5 flex items-center justify-between text-left">
+          <span class="font-title text-title-md text-on-secondary-navy" data-design-text-token="title-md">Rules &amp; Guidelines</span>
+          <span id="rules-chevron" class="material-symbols-outlined text-[22px] text-secondary-text transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+        </button>
+        <div id="rules-content" class="hidden px-4 pb-4 pt-1 border-t border-border-navy">
+          <ul id="event-rules" class="list-disc pl-5 flex flex-col gap-1.5 text-body-sm text-secondary-text">
+            <li>Carry a valid college ID card at the reporting desk 45 minutes prior.</li>
+            <li>Maximum stage time is 4 minutes for solo and 8 minutes for group entries.</li>
+            <li>Submit backing tracks in MP3 format via My Events before 18th March.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Register CTA -->
+    <footer class="fixed bottom-0 inset-x-0 max-w-md mx-auto z-30 bg-dark-background/95 border-t border-border-navy px-page-margin py-3.5">
+      <!-- COMPONENT: button-primary -->
+      <a id="register-cta" href="../registration/Registration.html?event=dance" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-accent-red text-on-accent-red font-label transition-colors duration-state-change ease-state-change hover:opacity-90 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-dark-background">
+        <span class="text-label-lg" data-design-text-token="label-lg">Register Now</span>
+      </a>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="2d2a33ff482c9bd8===../../images/hero_dancer.jpg|||530cfe05d981924a===../../images/event_group_dance.jpg|||7cb20989d63a996c===../../images/event_vocals.jpg|||7cb20989d63a996c===../../images/event_vocals.jpg|||cf9eefb980715303===../../images/event_acoustic_band.jpg|||b08e2cf801c6813a===../../images/event_nukkad_natak.jpg|||99f8f87748770967===../../images/event_live_art.jpg|||e37ec28602e48b22===../../images/cat_fashion.jpg|||b00e16cb43b64040===../../images/cat_photography.jpg">
+    var EVENTS = {
+      'dance': {
+        title: 'Dance Competition',
+        subtitle: 'Classical | Folk | Western',
+        date: '22nd March, 2025 · 2:00 PM',
+        venue: 'Main Auditorium',
+        format: 'Solo / Group',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCsVEqMIScGtAff9D32HeD578Og372-YYyIM96Dkle5ewj7Vji5z8fpuISGh1DISLQxYVCIkNKsU5wqgdY6BmzO9BZ-DvfyW7IWUoP7vOtGWhEknclfghNAyYkkAvfBGatbhww7fMuAp2TOHZhYVC6khxLur7pAvKlOFvgd9xr_HufjFiUmPC5IVE2GoCWlmAShdCqW5jYYzSC1wV8vu4EzvRR38-gSQ3qdYgqIHQYK-UVoDmM',
+        about: 'Showcase your rhythm, grace and creativity in our flagship Dance Competition at Miranda House. Open to soloists and college troupes across classical, folk, and western styles.',
+        rules: [
+          'Carry a valid college ID card at the reporting desk 45 minutes prior.',
+          'Time limit: 4 mins for solo and 8 mins for group choreography.',
+          'Upload backing audio tracks in MP3 format via My Events before 18th March.'
+        ]
+      },
+      'group-dance': {
+        title: 'Footloose · Group Dance',
+        subtitle: 'Western | Street | Contemporary',
+        date: '22nd March, 2025 · 4:30 PM',
+        venue: 'Main Stage',
+        format: 'Team (6–16 members)',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDd3-sEygSHV5mtl6SKQNZKqQNcJKf_bzphiD52GJ54UzmiZtJotCGpl576toTDo57qO7_rEXhx6Ydrsf8oSFJDhHH7zVqlN-RCjqr7-skt7IYRTzsqPpl_jtHA3cvCn4sfQLwFOveby_jTlVLDAR865Ijer7yoSaWIdEJ32h774e5xOaxU4eLAycxTD-3gIReQjLb--Xc-FdDPL6R2upUyzh3ai-S8Pbc8qOBXMacXIygQutiF0KrExaNO',
+        about: 'High-energy synchronized group choreography bringing together college dance societies from across Delhi University and NCWEB.',
+        rules: [
+          'Team size must be between 6 and 16 performers on stage.',
+          'Props are allowed; fire, water, or sharp objects are strictly prohibited.',
+          'Total stage time including setup is 9 minutes.'
+        ]
+      },
+      'singing': {
+        title: 'Singing Competition',
+        subtitle: 'Solo | Duet | Band',
+        date: '23rd March, 2025 · 11:00 AM',
+        venue: 'Main Stage',
+        format: 'Solo / Duet / Band',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCabXcHQFgZDOJ476Inml4hFAxMOH6qlXHfiMAMq3mePTWYuyF7FltHtbtvvDkg_ewRMcJJ0mELCshoUF6DEv2-6dxfc-miLMRUuGzTD86QPAlwh0NH35ED1F3VbNYc_g9l4q42IjJ74Kmdxg5VNyp75ikeUCpHkKbdwAqLlIUlS7yzPJJ2eQaLWwy19XeAZ6TqFPoBhhddBpHSSCpb_t3cABTjTtWY-KxmpKN0bvZdq57vxAXi',
+        about: 'Celebrate vocal artistry across Hindustani classical, semi-classical, indie, and western acoustic genres on the Malhaar Main Stage.',
+        rules: [
+          'Maximum 1 accompanist allowed for solo vocalists.',
+          'Time limit: 4 minutes for solo, 6 minutes for duet/band.',
+          'Pre-recorded vocal backing tracks are not permitted.'
+        ]
+      },
+      'vocals': {
+        title: 'Raga & Echoes · Vocals',
+        subtitle: 'Classical | Semi-Classical | Indie',
+        date: '23rd March, 2025 · 11:00 AM',
+        venue: 'Main Stage',
+        format: 'Solo',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCabXcHQFgZDOJ476Inml4hFAxMOH6qlXHfiMAMq3mePTWYuyF7FltHtbtvvDkg_ewRMcJJ0mELCshoUF6DEv2-6dxfc-miLMRUuGzTD86QPAlwh0NH35ED1F3VbNYc_g9l4q42IjJ74Kmdxg5VNyp75ikeUCpHkKbdwAqLlIUlS7yzPJJ2eQaLWwy19XeAZ6TqFPoBhhddBpHSSCpb_t3cABTjTtWY-KxmpKN0bvZdq57vxAXi',
+        about: 'An intimate vocal showcase celebrating classical ragas, ghazals, and soulful contemporary compositions.',
+        rules: [
+          'Time limit is 4 minutes including soundcheck.',
+          'Live tanpura or single acoustic accompaniment permitted.',
+          'Carry valid Miranda House / DU / NCWEB student ID.'
+        ]
+      },
+      'acoustic-band': {
+        title: 'Resonance · Acoustic Band',
+        subtitle: 'Acoustic | Indie | Fusion',
+        date: '22nd March, 2025 · 5:00 PM',
+        venue: 'Main Auditorium',
+        format: 'Band (3–7 members)',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDEOLZGPH-2Aa4tpTlupLW98qpu3u2WWK9TZXVD-KWL3lusE4xptXOqcXv_8DX4HHgZh5-uKEcRKzMwyV182E_YddFoc39HoIsWx4OY_86NJPLHH_K3Yq7y1jCO4BI7Iit5sAciHOO5iMl9M0r4E2KsU0qHbfDpvJxszj5zT5_WX1DAM9792fbTFRlbC-cC0mmK_EgYbuea4MqOtyMfly7OPJCha23MKwvLV6a3ZLX-OqBvEsfWScXRoiWe8w0',
+        about: 'Unplugged college bands compete with original compositions and acoustic arrangements in the Main Auditorium.',
+        rules: [
+          '3 to 7 members per band; drum kit and amps provided on stage.',
+          '10 minutes total including line-check and performance.',
+          'Original compositions earn bonus points from the jury.'
+        ]
+      },
+      'nukkad-natak': {
+        title: 'Awaaz · Nukkad Natak',
+        subtitle: 'Street Play | Social Theatre',
+        date: '21st March, 2025 · 3:00 PM',
+        venue: 'NCWEB Amphitheatre',
+        format: 'Team (8–20 members)',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAhWB0_5oRVuiSV6kwLiCIa9XwqEglax7Ros4Vl4huh9OKt5DPjOzG7nOQnYv0wtPEWIDthH6iQQNbQARvJpqJ4n1Vz074iSuH9evLYo2KzNMgqfmao_wOBKa9LDJqy6kbqpyUvk4di6rXufISGb6elPYBuBR8r03WoLG_NHLX2yAc6zUN8KJ47zWsgk-fNSFYFhzgG7TT0m_q48mNz1uXUWbioxm9FEzU7bNJv9ZvOqmaUsoQBKTeUOVN0lQ',
+        about: 'Bold, expressive street theatre tackling contemporary social themes with live dholak, vocals, and ensemble choreography.',
+        rules: [
+          'No microphones or pre-recorded audio allowed.',
+          'Performance duration: 15 to 20 minutes.',
+          'Teams must clear the amphitheatre circle immediately after their slot.'
+        ]
+      },
+      'live-art': {
+        title: 'Canvas & Ink · Live Art',
+        subtitle: 'Painting | Sketching | Mixed Media',
+        date: '21st March, 2025 · 11:00 AM',
+        venue: 'Front Lawns',
+        format: 'Solo',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrD2snVUTR636EYeXQQUKRM_KStp0MHAB6Jgp_ou5f6Il4KNPxbCd8JL1hK7ZTRreLgFR9OmDOMwi0CFR_TFcJ0vaUpc1tFR-ViHddc9mH4hJW6LAtS6eMtUk57_CKRWPOFyUkcjtnthGYOvLy86bbE9OyeP3OsZAKyIzK56loCsSnS_4rROp7jS_VemPyLlb21YaF3Av28m2Pm54eAWw2BL6PC72AzPuTGowFwtvbveI0dv_TrZViDR',
+        about: 'Create an original artwork live on the Miranda House Front Lawns inspired by the festival theme unveiled on the spot.',
+        rules: [
+          'A3 sheets and basic easels will be provided at the venue.',
+          'Participants must bring their own brushes, paints, and inks.',
+          'Duration: 2 hours 30 minutes.'
+        ]
+      },
+      'fashion': {
+        title: 'Vastra · Couture Walk',
+        subtitle: 'Couture | Ethnic | Fusion',
+        date: '23rd March, 2025 · 6:00 PM',
+        venue: 'Main Stage',
+        format: 'Team (8–14 models)',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCRYaS6jK6U1-DHZ5UtawA-PTkUbmVQ7yAmsZyUGw1DhSvOV-gH91ioLhGATrLNo_Tdc7EuoHvGEOpQVv0BxDun2fk1qlWe8X_43Ftar2w60P5vD6ZdDeAlzdQ1qJSoGvTx1NM4ejgv-wLrOytSIqHSDT489aKVfvJlgII4EYG_CByuVlIUj4IJWv8kRj-fR6u3Cr6AHZQLufcqglSyaGSZ_UdR2C54OzzrBMMWFV8VcCMhRyg',
+        about: 'Malhaar’s signature evening runway showcasing student-designed sustainable, heritage, and avant-garde collections.',
+        rules: [
+          'Submit theme brief and soundtrack 48 hours before the show.',
+          '8 to 14 models per team; 10 minutes maximum stage time.',
+          'Props must be handheld and safe for stage lighting.'
+        ]
+      },
+      'photography': {
+        title: 'Shutter Story · Photo Essay',
+        subtitle: 'On-Spot | Documentary | Street',
+        date: '21st–23rd March · Campus Wide',
+        venue: 'Campus Wide',
+        format: 'Solo',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDlQ6tbIfX377OUAsVqJ9W_gclt7AGObKPhpdoTdPFchZZXjPzLiiJ2wndqkMfhXKR2zzMMG02TzCAK6Vxt7fRcZSMQ8KES3IbgKIfbrs5Gxm_EvFWJxZYW3VNX3OUFmWVUWMVvpL47kLmGZaxNDmn1MflBw_CfLbsVQr8PAvgkRFWt855EyxypEop7OaE9rZA27FUdth4Np2P3c8yudkHwnxaf2EycoD98ctvgT17ynEdAREeEsRrW',
+        about: 'Capture the energy, backstage moments, and cultural spirit of Malhaar 2025 in a curated 5-photo visual story.',
+        rules: [
+          'DSLR, mirrorless, or smartphone cameras are permitted.',
+          'Only basic color correction allowed; no AI edits or composites.',
+          'Submit 5 RAW/JPEG frames by 23rd March, 4:00 PM.'
+        ]
+      }
+    };
+
+    function toggleRules() {
+      var content = document.getElementById('rules-content');
+      var chevron = document.getElementById('rules-chevron');
+      var btn = chevron.closest('button');
+      var isHidden = content.classList.contains('hidden');
+      if (isHidden) {
+        content.classList.remove('hidden');
+        chevron.style.transform = 'rotate(180deg)';
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        content.classList.add('hidden');
+        chevron.style.transform = 'rotate(0deg)';
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    (function initEvent() {
+      var params = new URLSearchParams(window.location.search);
+      var key = params.get('event') || 'dance';
+      var data = EVENTS[key] || EVENTS['dance'];
+      document.getElementById('event-hero').src = data.image;
+      document.getElementById('event-hero').alt = data.title;
+      document.getElementById('event-title').textContent = data.title;
+      document.getElementById('event-subtitle').textContent = data.subtitle;
+      document.getElementById('event-date').textContent = data.date;
+      document.getElementById('event-venue').textContent = data.venue;
+      document.getElementById('event-format').textContent = data.format;
+      document.getElementById('event-about').textContent = data.about;
+      document.getElementById('register-cta').href = '../registration/Registration.html?event=' + encodeURIComponent(key);
+
+      var rulesEl = document.getElementById('event-rules');
+      rulesEl.innerHTML = '';
+      data.rules.forEach(function (rule) {
+        var li = document.createElement('li');
+        li.textContent = rule;
+        rulesEl.appendChild(li);
+      });
+    })();
+  </script>
+
+
+</body></html>

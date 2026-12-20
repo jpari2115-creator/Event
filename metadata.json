@@ -1,0 +1,6 @@
+{
+  "name": "Prawaah",
+  "description": "Prawaah cultural festival app for Miranda House × NCWEB. Explore competitions, register solo or as a team, view the 3-day schedule, and manage festival passes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
